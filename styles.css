@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.calculator {
+    background: lightgrey;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 50px;
+
+}
+
+.num {
+    background: rgb(239, 239, 239)
+}
+
+.operator {
+    background: black;
+    color: white;
+}
+
+.clear {
+    background: red;
+    color: white;
+}
